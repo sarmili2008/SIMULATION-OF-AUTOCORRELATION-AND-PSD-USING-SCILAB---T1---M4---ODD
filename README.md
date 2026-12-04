@@ -1,4 +1,4 @@
-# SIMULATION-OF-AUTOCORRELATION-AND-PSD-USING-SCILAB---T1---M4---ODD
+# SIMULATION-OF-AUTOCORRELATION-AND-PSD-USING-SCILAB
 # SIMULATION OF AUTOCORRELATION AND PSD USING SCILAB
 
 ## AIM
@@ -56,4 +56,30 @@ Visualize the autocorrelation function and PSD.
 - If any Error, correct it in code and execute again.
 - Verify the generated waveform using Tabulation and Model Waveform.
 
-## MODEL GRAPH
+## PROGRAM
+```
+t=0:0.01:2*%pi;
+x=3*sin(5*t); 
+subplot(3,2,1); 
+plot(x); 
+au=xcorr(x,x);
+subplot(3,2,2); 
+plot(au); 
+v=fft(au); 
+subplot(3,2,3);
+plot(abs(v)); 
+fw=fft(x); 
+subplot(3,2,4); 
+plot(real(fw), imag(fw));
+fw2=(abs(fw)).^2;
+subplot(3,2,5); 
+plot(fw2);
+```
+## OUTPUT WAVEFORM
+
+Function Taken: 3sin(5t)
+
+<img width="610" height="576" alt="image" src="https://github.com/user-attachments/assets/7d4c0d4f-19cc-484a-9067-9d8b34330d1b" />
+
+## RESULT
+ Thus the autocorrelation and PSD are executed in SCILAB and output is verified.
