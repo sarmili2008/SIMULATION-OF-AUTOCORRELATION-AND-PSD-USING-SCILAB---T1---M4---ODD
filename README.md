@@ -82,4 +82,5 @@ Function Taken: 3sin(5t)
 <img width="610" height="576" alt="image" src="https://github.com/user-attachments/assets/7d4c0d4f-19cc-484a-9067-9d8b34330d1b" />
 
 ## RESULT
+
  Thus the autocorrelation and PSD are executed in SCILAB and output is verified.
